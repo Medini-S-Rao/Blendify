@@ -1,0 +1,43 @@
+# Secrets — never commit these
+.env
+client_secret*.json
+*.cache
+.cache
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Runtime artifacts
+skipped_tracks.log
+*.log
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Duplicate legacy folder
+backend copy/
+
+# Root-level duplicate scripts (code lives in backend/)
+blend_engine.py
+main.py
+mapper.py
+normalizer.py
+playlist_creator.py
+spotify_service.py
+youtube_service.py
+
+# OS
+.DS_Store
+Thumbs.db
